@@ -1,0 +1,1 @@
+{"name":"quoridor-race-to-centre","version":"1.0.0","type":"module","scripts":{"test":"node --test tests/engine.test.mjs tests/online.test.mjs"}}

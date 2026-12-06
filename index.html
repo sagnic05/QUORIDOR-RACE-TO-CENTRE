@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quoridor: Race to the Centre</title><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<canvas id="fx"></canvas><div id="err"></div>
+<div id="intro" class="screen"><div id="istage"></div><div class="ititle"><h1>QUORIDOR</h1><h2>RACE TO THE CENTRE</h2><p>One Board. Four Rivals. One Destination.</p></div><button id="skip" class="btn ghost">Skip intro</button></div>
+<nav id="nav"><b>QUORIDOR</b><button data-go="home">Home</button><button data-go="how">How to Play</button><button data-go="stats">Statistics</button><button data-go="settings">Settings</button><button id="snd">Sound: on</button></nav>
+<section id="home" class="screen"><div id="heroBoard"></div>
+<p class="eyebrow">QUORIDOR · RACE TO THE CENTRE</p>
+<h1 class="hero">THE CENTRE IS YOURS TO CLAIM.</h1>
+<p class="sub">Outthink your rivals. Control the board. Race to the centre.</p>
+<p class="tag">One Board. Four Rivals. One Destination.</p>
+<div><button class="btn" data-go="setup">PLAY NOW</button> <button class="btn ghost" data-go="how">HOW TO PLAY</button></div></section>
+<section id="setup" class="screen"><h2>Choose Your Match</h2><div class="cards" id="cMode"></div>
+<h3>Players</h3><div class="cards" id="cCount"></div>
+<div id="aiOpts"><h3>AI Difficulty</h3><div class="cards" id="cDiff"></div><h3>AI Personality</h3><div class="cards" id="cPers"></div></div>
+<h3>Your Colour</h3><div class="cards small" id="cColor"></div><h3>Your Name</h3><input id="pname" value="Player 1" maxlength="14">
+<div style="margin-top:18px"><button class="btn" id="start">START GAME</button></div></section>
+<section id="how" class="screen"><h2>How to Play</h2><div id="tut"></div></section>
+<section id="stats" class="screen"><h2>Statistics</h2><div id="st"></div></section>
+<section id="settings" class="screen"><h2>Settings</h2><div class="set">
+<label>Music <input type="checkbox" data-k="music"></label><label>Sound effects <input type="checkbox" data-k="sound"></label><label>Volume <input type="range" min="0" max="100" data-k="vol"></label>
+<label>Animation <select data-k="anim"><option value="full">Full</option><option value="low">Low</option></select></label><label>Reduced motion <input type="checkbox" data-k="motion"></label>
+<label>Play intro <input type="checkbox" data-k="intro"></label><label>Board theme <select data-k="theme"><option value="night">Night</option><option value="ember">Ember</option><option value="forest">Forest</option></select></label>
+<button class="btn sm" id="fs">Fullscreen</button></div></section>
+<section id="online" class="screen"><h2>Online Multiplayer</h2><div class="row"><input id="oName" placeholder="Your name" maxlength="14"><select id="oCount"><option>2</option><option>3</option><option>4</option></select><button class="btn" id="oCreate">CREATE ROOM</button></div>
+<div class="row"><input id="oCode" placeholder="ROOM CODE" maxlength="5"><button class="btn ghost" id="oJoin">JOIN ROOM</button></div><p id="oMsg" class="err"></p>
+<div id="oLobby" style="display:none" class="panel"><h3>Room <b id="oRoomCode"></b> <button class="btn sm ghost" id="oCopy">Copy</button></h3><div id="oList"></div><button class="btn" id="oReady">READY / UNREADY</button> <button class="btn" id="oStart">START GAME</button></div></section>
+<section id="game" class="screen"><div id="cards"></div>
+<div id="bar"><button id="bMove" class="btn sm">Move</button><button id="bWall" class="btn sm ghost">Wall</button><button id="bCancel" class="btn sm ghost">Cancel (Esc)</button><button id="bRot" class="btn sm ghost">Rotate (R)</button><button id="bFs" class="btn sm ghost">Fullscreen</button><button id="bPause" class="btn sm ghost">Pause</button><button id="bRe" class="btn sm ghost">Restart</button></div>
+<div id="status"></div><div id="board"></div><div id="log"></div></section>
+<div id="modal" class="screen"><div class="panel"><h2 id="mt"></h2><p id="mp"></p><div id="mb"></div></div></div>
+<script type="module" src="js/main.js"></script></body></html>
